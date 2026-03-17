@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "ClinxAI",
+    "slug": "ClinxAI",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "scheme": "clinxai",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0F1C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clinxai.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Clinx AI needs camera access to scan medicine barcodes and identify tablets."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0F1C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.clinxai.app",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Clinx AI needs camera access to scan medicine barcodes and identify tablets."
+        }
+      ]
+    ],
+    "extra": {
+      "apiKeys": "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"
+    }
+  }
+}
